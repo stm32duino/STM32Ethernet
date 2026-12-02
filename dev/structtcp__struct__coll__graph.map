@@ -1,5 +1,5 @@
 <map id="tcp_struct" name="tcp_struct">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,93,92,119"/>
-<area shape="rect" id="Node000002" href="$structpbuf__data.html" title=" " alt="" coords="5,5,92,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="51,45,51,93,46,93,46,45"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="6,106,91,134"/>
+<area shape="rect" id="Node000002" href="$structpbuf__data.html" title=" " alt="" coords="5,5,92,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="51,47,51,106,46,105,46,50"/>
 </map>

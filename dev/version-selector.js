@@ -1,10 +1,11 @@
 document.addEventListener("DOMContentLoaded", async () => {
+  // The site is served at <origin>/<Library>/<version>/<page>
   const path = window.location.pathname.split("/").filter(Boolean);
-  if (path.length < 2 || path[0] !== "STM32Ethernet") {
+  if (path.length < 2) {
     return;
   }
 
-  const siteRoot = `${window.location.origin}/STM32Ethernet/`;
+  const siteRoot = `${window.location.origin}/${path[0]}/`;
   let versions;
   try {
     const response = await fetch(`${siteRoot}versions.json`);
