@@ -57,6 +57,21 @@
   #include "variant.h"
 #endif
 
+#if !defined(CORE_CRITICAL_SECTION)
+/* Provided by the core since 3.2.0 */
+static inline uint32_t core_critical_enter(void)
+{
+  uint32_t primask = __get_PRIMASK();
+  __disable_irq();
+  return primask;
+}
+
+static inline void core_critical_exit(uint32_t primask)
+{
+  __set_PRIMASK(primask);
+}
+#endif
+
 #ifdef __cplusplus
 extern "C" {
 #endif
@@ -171,7 +186,9 @@ void HAL_ETH_MspInit(ETH_HandleTypeDef *heth)
 #endif /* ETH_INPUT_USE_IT */
 
   /* Enable ETHERNET clock  */
+  uint32_t primask = core_critical_enter();
   __HAL_RCC_ETH_CLK_ENABLE();
+  core_critical_exit(primask);
 }
 
 /*******************************************************************************
