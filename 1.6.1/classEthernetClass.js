@@ -1,0 +1,25 @@
+var classEthernetClass =
+[
+    [ "begin", "classEthernetClass.html#a58f209799a0ce229d82f99310a4259dd", null ],
+    [ "begin", "classEthernetClass.html#abea5ced5cc5ec84614e9871be305ffff", null ],
+    [ "begin", "classEthernetClass.html#afb93780f82a981ca63c5a86d020db7a5", null ],
+    [ "begin", "classEthernetClass.html#ac7de1f79fc5898de028f8cca2d6c048e", null ],
+    [ "begin", "classEthernetClass.html#acb1a4a90bcc1d397173bda0a275cd154", null ],
+    [ "begin", "classEthernetClass.html#a5c01ed06ed542e0791418a9250b4068f", null ],
+    [ "begin", "classEthernetClass.html#a236b4a1a4d65bb54156030ce3f0798a9", null ],
+    [ "begin", "classEthernetClass.html#a681ed1459789e56d32e4f8e541a925ef", null ],
+    [ "begin", "classEthernetClass.html#afd8caa4482369ffd5043384343021e91", null ],
+    [ "begin", "classEthernetClass.html#a5c7fc5bd5aeeff273e069ac03fb428eb", null ],
+    [ "dnsServerIP", "classEthernetClass.html#a4ff7df15c4a771dd83a2fd3384449671", null ],
+    [ "gatewayIP", "classEthernetClass.html#a31baadea8fa00b08040ea9892ccf37cf", null ],
+    [ "linkStatus", "classEthernetClass.html#a61344951a1415990181acadf8a6a6ab5", null ],
+    [ "localIP", "classEthernetClass.html#a7c4cc37a928541998d6418fdb0e09efa", null ],
+    [ "MACAddress", "classEthernetClass.html#a32859546aa6f3ec81cce65d535f945d3", null ],
+    [ "maintain", "classEthernetClass.html#a8b0d2f7306011006e5830a794ba70689", null ],
+    [ "schedule", "classEthernetClass.html#a5cfb74ce630a534169419a04f82f54e4", null ],
+    [ "setDnsServerIP", "classEthernetClass.html#a83179e042a5f0ba137d46a733f7aa443", null ],
+    [ "setMACAddress", "classEthernetClass.html#a5e6d60296f32d685d33a2af30e893d84", null ],
+    [ "subnetMask", "classEthernetClass.html#a681cb958e0ca4b2b2e4aa5e10e10aa01", null ],
+    [ "EthernetClient", "classEthernetClass.html#afc01a27fff227f851230c6370453a09e", null ],
+    [ "EthernetServer", "classEthernetClass.html#a785f428668d14e56fb12f9c51e236fa5", null ]
+];

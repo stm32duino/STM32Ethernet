@@ -1,0 +1,44 @@
+<map id="src/STM32Ethernet.h" name="src/STM32Ethernet.h">
+<area shape="rect" id="Node000001" title="Main header of the STM32Ethernet library." alt="" coords="253,5,408,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="108,81,194,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,35,198,77,195,73,300,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="61,157,158,184"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="311,36,207,111,146,150,142,146,204,106,314,32"/>
+<area shape="rect" id="Node000004" href="$EthernetClient_8h.html" title="TCP client class of the Ethernet library." alt="" coords="268,81,394,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="332,31,333,66,328,64,329,36"/>
+<area shape="rect" id="Node000016" href="$EthernetServer_8h.html" title="TCP server class of the Ethernet library." alt="" coords="461,81,590,109"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="365,31,479,75,474,76,365,36"/>
+<area shape="rect" id="Node000018" href="$Dhcp_8h.html" title="DHCP client declarations for the Ethernet library." alt="" coords="635,81,701,109"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="391,31,622,82,617,84,391,36"/>
+<area shape="poly" id="edge7_Node000004_Node000003" title=" " alt="" coords="289,111,165,154,162,149,293,107"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="181,157,264,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="309,111,256,150,253,146,314,108"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="288,157,352,184"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="330,107,326,143,322,140,327,111"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="376,157,448,184"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="346,107,389,146,384,146,345,112"/>
+<area shape="rect" id="Node000008" href="$stm32__eth_8h.html" title="Include stm32_eth source files." alt="" coords="413,232,558,260"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="382,107,425,125,445,139,462,155,479,185,486,218,481,216,474,187,458,158,442,143,422,130,382,112"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="5,308,107,336"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="413,261,122,310,121,305,412,256"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="131,308,242,336"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="434,261,256,306,255,301,429,261"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="267,308,362,336"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="457,260,360,304,358,299,452,261"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="386,308,475,336"/>
+<area shape="poly" id="edge12_Node000008_Node000012" title=" " alt="" coords="478,259,451,298,448,293,473,262"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="499,308,584,336"/>
+<area shape="poly" id="edge13_Node000008_Node000013" title=" " alt="" coords="497,258,525,297,520,295,494,263"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="608,308,693,336"/>
+<area shape="poly" id="edge14_Node000008_Node000014" title=" " alt="" coords="515,258,610,302,605,301,514,263"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="717,308,803,336"/>
+<area shape="poly" id="edge15_Node000008_Node000015" title=" " alt="" coords="535,258,704,305,699,305,534,263"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="523,157,597,184"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="533,107,550,143,545,142,530,112"/>
+<area shape="rect" id="Node000019" href="$EthernetUdp_8h.html" title="UDP class of the Ethernet library." alt="" coords="622,157,736,184"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="671,107,677,143,672,140,668,111"/>
+<area shape="poly" id="edge22_Node000019_Node000008" title=" " alt="" coords="647,184,534,229,533,224,642,186"/>
+<area shape="poly" id="edge21_Node000019_Node000015" title=" " alt="" coords="682,182,691,219,706,259,736,298,731,296,702,261,686,220,679,187"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="716,232,775,260"/>
+<area shape="poly" id="edge20_Node000019_Node000020" title=" " alt="" coords="692,182,726,222,721,220,690,187"/>
+</map>

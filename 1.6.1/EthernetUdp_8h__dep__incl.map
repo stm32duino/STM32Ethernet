@@ -1,0 +1,25 @@
+<map id="src/EthernetUdp.h" name="src/EthernetUdp.h">
+<area shape="rect" id="Node000001" title="UDP class of the Ethernet library." alt="" coords="455,5,592,33"/>
+<area shape="rect" id="Node000002" href="$Dhcp_8h.html" title="DHCP client declarations for the Ethernet library." alt="" coords="219,81,308,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="460,39,310,83,308,78,465,36"/>
+<area shape="rect" id="Node000009" href="$Dns_8cpp.html" title="DNS client implementation for the Ethernet library." alt="" coords="561,157,657,184"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="549,42,579,80,598,121,609,158,604,155,593,122,575,82,547,47"/>
+<area shape="rect" id="Node000010" href="$Dns_8h.html" title="DNS client declarations for the Ethernet library." alt="" coords="483,81,564,109"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="525,47,526,82,522,79,522,51"/>
+<area shape="rect" id="Node000003" href="$Dhcp_8cpp.html" title="DHCP client implementation for the Ethernet library." alt="" coords="65,157,169,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="222,118,144,159,142,154,226,114"/>
+<area shape="rect" id="Node000004" href="$STM32Ethernet_8cpp.html" title="Implementation of the global Ethernet object." alt="" coords="5,232,176,260"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="246,119,217,154,183,186,148,213,114,234,112,229,145,208,179,182,213,150,241,122"/>
+<area shape="rect" id="Node000005" href="$STM32Ethernet_8h.html" title="Main header of the STM32Ethernet library." alt="" coords="244,157,399,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="284,119,314,157,308,156,282,124"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="267,192,133,234,131,229,264,187"/>
+<area shape="rect" id="Node000006" href="$EthernetClient_8cpp.html" title="TCP client implementation of the Ethernet library." alt="" coords="391,232,555,260"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="363,189,449,232,444,232,361,194"/>
+<area shape="rect" id="Node000007" href="$EthernetServer_8cpp.html" title="TCP server implementation of the Ethernet library." alt="" coords="200,232,368,260"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="310,197,292,234,289,230,305,200"/>
+<area shape="rect" id="Node000008" href="$EthernetUdp_8cpp.html" title="UDP implementation of the Ethernet library." alt="" coords="580,232,732,260"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="396,186,598,231,593,232,396,191"/>
+<area shape="poly" id="edge12_Node000010_Node000006" title=" " alt="" coords="517,122,480,234,476,230,512,125"/>
+<area shape="poly" id="edge13_Node000010_Node000008" title=" " alt="" coords="528,121,536,154,551,183,583,211,620,232,615,231,580,215,547,186,531,155,525,126"/>
+<area shape="poly" id="edge11_Node000010_Node000009" title=" " alt="" coords="552,117,597,157,591,156,550,122"/>
+</map>
